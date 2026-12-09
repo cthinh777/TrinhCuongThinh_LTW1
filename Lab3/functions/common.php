@@ -30,10 +30,10 @@ function showProductTable($products, $tableTitle)
         <thead class='table-dark'>
             <tr>
                 <th width='60'>STT</th>
-                <th width='120'>Ma SP</th>
-                <th>Ten san pham</th>
-                <th width='120'>So lượng</th>
-                <th width='180' class='text-end'>Gia nhap</th>
+                <th width='120'>Mã SP</th>
+                <th>Tên sản phẩm</th>
+                <th width='120'>Số lượng</th>
+                <th width='180' class='text-end'>Giá nhập</th>
             </tr>
         </thead>
         <tbody>
