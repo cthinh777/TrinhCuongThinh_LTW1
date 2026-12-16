@@ -25,7 +25,7 @@
         </div>
 
         <hr class="border-secondary my-4">
-
+        <a href="https://www.google.com" target="_blank">google</a>
         <div class="text-center text-white-50 small">
             &copy; 2026 Website PHP. All Rights Reserved.
         </div>
