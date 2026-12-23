@@ -1,0 +1,4 @@
+1. Giống nhau
+MySQL và SQLite đều có thể sử dụng PDO trong PHP để kết nối và truy vấn dữ liệu. Cả hai đều hỗ trợ các câu lệnh SQL cơ bản như SELECT, INSERT, UPDATE, DELETE. Ngoài ra, cả hai đều có thể sử dụng prepare() và execute() để thực hiện truy vấn có tham số, giúp hạn chế lỗi SQL Injection. Việc lấy dữ liệu cũng tương tự nhau thông qua fetch() và fetchAll(), đồng thời đều hỗ trợ xử lý lỗi bằng try...catch.
+2. Khác nhau
+MySQL và SQLite khác nhau chủ yếu ở cách kết nối và lưu trữ dữ liệu. MySQL cần có máy chủ cơ sở dữ liệu, thường yêu cầu host, username, password và tên database để kết nối. Trong khi đó, SQLite không cần máy chủ riêng mà lưu trữ dữ liệu trực tiếp trong một file trên máy tính. MySQL phù hợp với các ứng dụng lớn, có nhiều người dùng truy cập cùng lúc, còn SQLite phù hợp với các ứng dụng nhỏ, đơn giản và không cần hệ thống máy chủ riêng.
